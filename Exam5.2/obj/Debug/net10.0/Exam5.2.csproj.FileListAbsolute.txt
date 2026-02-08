@@ -1,0 +1,14 @@
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/bin/Debug/net10.0/Exam5.2
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/bin/Debug/net10.0/Exam5.2.deps.json
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/bin/Debug/net10.0/Exam5.2.runtimeconfig.json
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/bin/Debug/net10.0/Exam5.2.dll
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/bin/Debug/net10.0/Exam5.2.pdb
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/Exam5.2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/Exam5.2.AssemblyInfoInputs.cache
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/Exam5.2.AssemblyInfo.cs
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/Exam5.2.csproj.CoreCompileInputs.cache
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/Exam5.2.dll
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/refint/Exam5.2.dll
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/Exam5.2.pdb
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/Exam5.2.genruntimeconfig.cache
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.2/obj/Debug/net10.0/ref/Exam5.2.dll
