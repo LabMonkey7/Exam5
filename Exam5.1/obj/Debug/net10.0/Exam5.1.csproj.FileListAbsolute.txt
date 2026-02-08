@@ -12,3 +12,4 @@
 /Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.1/obj/Debug/net10.0/Exam5.1.pdb
 /Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.1/obj/Debug/net10.0/Exam5.1.genruntimeconfig.cache
 /Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.1/obj/Debug/net10.0/ref/Exam5.1.dll
+/Users/jaidenfraser/Desktop/Tutor Exam/Exam5/Exam5.1/obj/Debug/net10.0/Exam5.1.sourcelink.json
